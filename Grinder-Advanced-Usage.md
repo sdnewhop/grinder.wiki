@@ -3,7 +3,10 @@
 This wiki section explains how the Grinder Framework works.
 
 ## Contents
-1. Flags
+1. [Flags](#flags)
+   - [Section Description](#section-description)
+   - [Grinder Basic Arguments and Flags](#grinder-basic-arguments-and-flags)
+   - [Grinder Flags Explanation](#grinder-flags-explanation)
 
 ## Flags
 ### Section Description
